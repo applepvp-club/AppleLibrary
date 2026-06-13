@@ -1,0 +1,4 @@
+name: AppleLibrary
+version: '1.0'
+main: org.dimasik.appleLibrary.AppleLibrary
+api-version: '1.21'
